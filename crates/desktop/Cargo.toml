@@ -15,7 +15,7 @@ sha2 = "0.11"
 uuid = "1.17"
 
 [target.'cfg(target_os = "macos")'.dependencies]
-tray-icon = { version = "=0.26.1", default-features = false }
+tray-icon = { version = "=0.27.0", default-features = false }
 [target.'cfg(target_os = "linux")'.dependencies]
 tray-icon = { version = "=0.26.1", default-features = false, features = ["ksni"] }
 
